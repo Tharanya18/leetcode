@@ -261,6 +261,7 @@
 | [0189-rotate-array](https://github.com/Tharanya18/leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Tharanya18/leetcode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Tharanya18/leetcode/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/Tharanya18/leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Tharanya18/leetcode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Tharanya18/leetcode/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/Tharanya18/leetcode/tree/master/0367-valid-perfect-square) |
@@ -361,6 +362,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Tharanya18/leetcode/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Tharanya18/leetcode/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/Tharanya18/leetcode/tree/master/0682-baseball-game) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Tharanya18/leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -472,4 +474,8 @@
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Tharanya18/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Tharanya18/leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->

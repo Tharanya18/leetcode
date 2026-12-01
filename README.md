@@ -260,6 +260,7 @@
 | [0202-happy-number](https://github.com/Tharanya18/leetcode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Tharanya18/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Tharanya18/leetcode/tree/master/0268-missing-number) |
+| [0326-power-of-three](https://github.com/Tharanya18/leetcode/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/Tharanya18/leetcode/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/Tharanya18/leetcode/tree/master/0412-fizz-buzz) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Tharanya18/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -280,6 +281,7 @@
 | [0025-reverse-nodes-in-k-group](https://github.com/Tharanya18/leetcode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0143-reorder-list](https://github.com/Tharanya18/leetcode/tree/master/0143-reorder-list) |
 | [0231-power-of-two](https://github.com/Tharanya18/leetcode/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/Tharanya18/leetcode/tree/master/0326-power-of-three) |
 ## Sorting
 |  |
 | ------- |

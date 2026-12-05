@@ -33,6 +33,7 @@
 | [0238-product-of-array-except-self](https://github.com/Tharanya18/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Tharanya18/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Tharanya18/leetcode/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/Tharanya18/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0334-increasing-triplet-subsequence](https://github.com/Tharanya18/leetcode/tree/master/0334-increasing-triplet-subsequence) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Tharanya18/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/Tharanya18/leetcode/tree/master/0455-assign-cookies) |
@@ -181,6 +182,7 @@
 | [0189-rotate-array](https://github.com/Tharanya18/leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Tharanya18/leetcode/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Tharanya18/leetcode/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/Tharanya18/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Tharanya18/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Tharanya18/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/Tharanya18/leetcode/tree/master/0392-is-subsequence) |
@@ -234,6 +236,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Tharanya18/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Tharanya18/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Tharanya18/leetcode/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/Tharanya18/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Tharanya18/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/Tharanya18/leetcode/tree/master/0367-valid-perfect-square) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Tharanya18/leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -282,6 +285,7 @@
 | ------- |
 | [0231-power-of-two](https://github.com/Tharanya18/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Tharanya18/leetcode/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/Tharanya18/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Tharanya18/leetcode/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Tharanya18/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Tharanya18/leetcode/tree/master/2206-divide-array-into-equal-pairs) |
@@ -448,6 +452,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Tharanya18/leetcode/tree/master/0141-linked-list-cycle) |
+| [0287-find-the-duplicate-number](https://github.com/Tharanya18/leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Brute-Force Search
 |  |
 | ------- |
@@ -488,4 +493,8 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Tharanya18/leetcode/tree/master/0258-add-digits) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Tharanya18/leetcode/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->

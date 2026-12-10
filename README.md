@@ -76,6 +76,7 @@
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Tharanya18/leetcode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Tharanya18/leetcode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Tharanya18/leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2295-replace-elements-in-an-array](https://github.com/Tharanya18/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/Tharanya18/leetcode/tree/master/2404-most-frequent-even-element) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Tharanya18/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Tharanya18/leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -114,6 +115,7 @@
 | [2103-rings-and-rods](https://github.com/Tharanya18/leetcode/tree/master/2103-rings-and-rods) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Tharanya18/leetcode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Tharanya18/leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2295-replace-elements-in-an-array](https://github.com/Tharanya18/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/Tharanya18/leetcode/tree/master/2404-most-frequent-even-element) |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/Tharanya18/leetcode/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Tharanya18/leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -399,6 +401,7 @@
 | [2073-time-needed-to-buy-tickets](https://github.com/Tharanya18/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2079-watering-plants](https://github.com/Tharanya18/leetcode/tree/master/2079-watering-plants) |
 | [2105-watering-plants-ii](https://github.com/Tharanya18/leetcode/tree/master/2105-watering-plants-ii) |
+| [2295-replace-elements-in-an-array](https://github.com/Tharanya18/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2390-removing-stars-from-a-string](https://github.com/Tharanya18/leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [3838-weighted-word-mapping](https://github.com/Tharanya18/leetcode/tree/master/3838-weighted-word-mapping) |
 ## Prefix Sum
